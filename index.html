@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Water Level Monitoring</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-icon">💧</span><div><strong>AquaSense</strong><small>Smart Water Monitoring</small></div></div>
+    <span class="status"><i></i> System online</span>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <p class="eyebrow">SMART TANK DASHBOARD</p>
+      <h1>Water level overview</h1>
+      <p>Monitor your tank level and keep track of water usage.</p>
+    </section>
+
+    <section class="dashboard">
+      <article class="card level-card">
+        <div class="card-heading"><div><p class="muted">CURRENT WATER LEVEL</p><h2 id="levelText">65%</h2></div><span class="pill" id="levelState">Normal</span></div>
+        <div class="tank-wrap">
+          <div class="tank">
+            <div class="water" id="waterFill"><span class="water-shine"></span></div>
+            <div class="tank-mark mark-100">100%</div><div class="tank-mark mark-75">75%</div><div class="tank-mark mark-50">50%</div><div class="tank-mark mark-25">25%</div><div class="tank-mark mark-0">0%</div>
+          </div>
+          <div class="tank-caption"><strong id="litres">650 L</strong><span>of 1,000 L capacity</span></div>
+        </div>
+        <div class="level-actions"><button id="simulateBtn" class="primary">Simulate level change</button><button id="resetBtn" class="secondary">Reset demo</button></div>
+      </article>
+
+      <article class="card summary-card">
+        <p class="muted">TANK SUMMARY</p>
+        <div class="metric"><span>Tank capacity</span><strong>1,000 L</strong></div>
+        <div class="metric"><span>Current volume</span><strong id="volumeMetric">650 L</strong></div>
+        <div class="metric"><span>Last updated</span><strong id="updated">Just now</strong></div>
+        <div class="note">Demo mode: readings are simulated in your browser.</div>
+      </article>
+    </section>
+
+    <section class="alert" id="alertBox"><span>✓</span><div><strong>Tank level is normal</strong><p>No action is needed right now.</p></div></section>
+    <footer>Student project · Smart Water Level Monitoring System</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
